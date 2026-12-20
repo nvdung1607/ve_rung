@@ -1,0 +1,21 @@
+{
+  "description": "16 đỉnh núi sắp xếp theo độ cao tăng dần cho khối Bản đồ 3D tương tác trên Trang chủ Về Rừng",
+  "peaks": [
+    { "order": 1, "name": "Hàm Lợn", "elevationM": 462, "distanceKm": 8, "tourSlugs": ["ham-lon", "ham-lon-suoi"], "multiTourBadge": "2 tour" },
+    { "order": 2, "name": "Núi Muối", "elevationM": 2215, "distanceKm": 16, "tourSlugs": ["nui-muoi"], "multiTourBadge": null },
+    { "order": 3, "name": "Tây Côn Lĩnh", "elevationM": 2427, "distanceKm": 14, "tourSlugs": ["tay-con-linh"], "multiTourBadge": null },
+    { "order": 4, "name": "Can - Chu", "elevationM": 2751, "distanceKm": 18, "tourSlugs": ["can-chu", "can-chu-mieu"], "multiTourBadge": "2 tour" },
+    { "order": 5, "name": "Sa Mu - U Bò", "elevationM": 2756, "distanceKm": 23, "tourSlugs": ["samu"], "multiTourBadge": null },
+    { "order": 6, "name": "Ngũ Chỉ Sơn", "elevationM": 2858, "distanceKm": 12, "tourSlugs": ["ngu-chi-son"], "multiTourBadge": null },
+    { "order": 7, "name": "Lảo Thẩn", "elevationM": 2860, "distanceKm": 16, "tourSlugs": ["lao-than"], "multiTourBadge": null },
+    { "order": 8, "name": "Phu Sa Phìn", "elevationM": 2868, "distanceKm": 16, "tourSlugs": ["phu-sa-phin"], "multiTourBadge": null },
+    { "order": 9, "name": "Nam Kang Ho Tao", "elevationM": 2881, "distanceKm": 28, "tourSlugs": ["nam-kang-ho-tao"], "multiTourBadge": null },
+    { "order": 10, "name": "Lùng Cúng", "elevationM": 2913, "distanceKm": 16, "tourSlugs": ["lung-cung"], "multiTourBadge": null },
+    { "order": 11, "name": "Nhìu Cồ San", "elevationM": 2965, "distanceKm": 20, "tourSlugs": ["nhiu-co-san"], "multiTourBadge": null },
+    { "order": 12, "name": "Tà Chì Nhù", "elevationM": 2979, "distanceKm": 20, "tourSlugs": ["ta-chi-nhu", "ta-chi-nhu-nam-nghiep"], "multiTourBadge": "2 tour" },
+    { "order": 13, "name": "Tả Liên Sơn & Răng Cưa", "elevationM": 2996, "distanceKm": 16, "tourSlugs": ["ta-lien-son"], "multiTourBadge": null },
+    { "order": 14, "name": "Ky Quan San", "elevationM": 3046, "distanceKm": 26, "tourSlugs": ["ky-quan-san"], "multiTourBadge": null },
+    { "order": 15, "name": "Putaleng", "elevationM": 3049, "distanceKm": 16, "tourSlugs": ["putaleng2d", "putaleng"], "multiTourBadge": "2 tour" },
+    { "order": 16, "name": "Fansipan", "elevationM": 3143, "distanceKm": 18, "tourSlugs": ["fansipan"], "multiTourBadge": null }
+  ]
+}

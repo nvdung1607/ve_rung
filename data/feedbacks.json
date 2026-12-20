@@ -1,0 +1,84 @@
+{
+  "feedbacks": [
+    {
+      "id": "fb-01",
+      "authorName": "Minh Anh",
+      "tourSlug": "ta-chi-nhu",
+      "tourName": "Tà Chì Nhù",
+      "tripDate": "Tháng 11/2026",
+      "rating": 5,
+      "quote": "Lần đầu đi trekking mà trúng đúng biển mây dày đặc. Thích nhất là cách Về Rừng tổ chức nhóm nhỏ, không xô bồ, leader đi chậm đợi từng người và đồ ăn trên lán ngon ngoài sức tưởng tượng!",
+      "photos": [
+        "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80"
+      ],
+      "source": "facebook",
+      "featured": true
+    },
+    {
+      "id": "fb-02",
+      "authorName": "Hoàng Nam",
+      "tourSlug": "tay-con-linh",
+      "tourName": "Tây Côn Lĩnh",
+      "tripDate": "Tháng 11/2026",
+      "rating": 5,
+      "quote": "Đọc câu slogan 'chúng ta chỉ là những con vượn đang nhớ nhà' mà đăng ký luôn. Đi về mới thấy đúng thật, tắt điện thoại 1 ngày giữa rừng nguyên sinh Tây Côn Lĩnh đầu óc nhẹ hẳn.",
+      "photos": [
+        "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=80"
+      ],
+      "source": "zalo",
+      "featured": true
+    },
+    {
+      "id": "fb-03",
+      "authorName": "Thu Hà",
+      "tourSlug": "lao-than",
+      "tourName": "Lảo Thẩn",
+      "tripDate": "Tháng 12/2026",
+      "rating": 5,
+      "quote": "Mình dân văn phòng ít tập thể dục nhưng đi Lảo Thẩn cùng Về Rừng vẫn lên đỉnh ngon lành nhờ anh leader chỉ cách thở và phân phối sức. Chắc chắn sẽ đi tiếp Nhìu Cồ San!",
+      "photos": [
+        "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80"
+      ],
+      "source": "facebook",
+      "featured": true
+    },
+    {
+      "id": "fb-04",
+      "authorName": "Quốc Bảo",
+      "tourSlug": "ky-quan-san",
+      "tourName": "Ky Quan San",
+      "tripDate": "Tháng 10/2026",
+      "rating": 5,
+      "quote": "Cung 3 ngày khá căng nhưng mọi thứ từ xe giường nằm, porter mang đồ đến bữa tối nóng hổi trên lán đều chỉn chu. Rất ấn tượng cách đội ngũ thu gom sạch rác mang xuống núi.",
+      "photos": [],
+      "source": "website",
+      "featured": true
+    },
+    {
+      "id": "fb-05",
+      "authorName": "Lan Phương",
+      "tourSlug": "nui-muoi",
+      "tourName": "Núi Muối",
+      "tripDate": "Tháng 11/2026",
+      "rating": 5,
+      "quote": "Xem bảng dự báo săn mây trên web thấy 88% nên chốt lịch đi luôn, ai ngờ trúng biển mây thật! Ảnh chụp mang về đủ đăng cả năm.",
+      "photos": [
+        "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80"
+      ],
+      "source": "zalo",
+      "featured": true
+    },
+    {
+      "id": "fb-06",
+      "authorName": "Đức Huy",
+      "tourSlug": "putaleng",
+      "tourName": "Putaleng (3 Ngày)",
+      "tripDate": "Tháng 10/2026",
+      "rating": 5,
+      "quote": "Rừng đỗ quyên và suối đá ở Putaleng quá đẹp. Cảm ơn team Về Rừng đã giữ năng lượng cực kỳ văn minh, ấm áp suốt 3 ngày mưa nắng thất thường.",
+      "photos": [],
+      "source": "facebook",
+      "featured": true
+    }
+  ]
+}

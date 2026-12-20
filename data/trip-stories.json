@@ -1,0 +1,80 @@
+{
+  "stories": [
+    {
+      "id": "story-01",
+      "slug": "ta-chi-nhu-bien-may-thang-11",
+      "tourSlug": "ta-chi-nhu",
+      "tourName": "Tà Chì Nhù",
+      "title": "Tà Chì Nhù tháng 11: Khi đại dương mây tràn qua sống núi 2.979m",
+      "tripDate": "2026-11-14",
+      "weatherSummary": "Nắng trong, biển mây dày 90%, nhiệt độ đỉnh 9°C",
+      "guestCount": 11,
+      "coverImage": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1400&q=80",
+      "summary": "11 con người xa lạ từ Hà Nội gặp nhau trên chuyến xe đêm lên Trạm Tấu, để rồi cùng lặng đi trước biển mây cuồn cuộn lúc 6 giờ sáng.",
+      "content": "Chuyến đi bắt đầu bằng cơn mưa phùn lất phất dưới chân mỏ chì, khiến cả đoàn ai cũng hồi hộp. Nhưng đúng như dự báo từ bảng thời tiết săn mây, càng lên cao qua mốc 2.400m, lớp mây thấp dần tụ lại ngay dưới chân.\n\n5h30 sáng ngày thứ hai, cả đoàn đội đèn pin tiến lên chóp inox 2.979m. Khi tia nắng đầu tiên xuyên qua tầng mây mỏng, cả thung lũng phía dưới biến thành một biển bông trắng xóa. Không ai nói gì suốt 10 phút — chỉ có tiếng gió rít qua cỏ cháy và cảm giác nhẹ bẫng như vừa trút bỏ hết áp lực phố thị.",
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Bình minh trên sống núi Tà Chì Nhù"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Biển mây dày đặc lúc 6h15 sáng"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Đường xuống núi qua những triền cỏ cháy"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "id": "story-02",
+      "slug": "tay-con-linh-rung-co-thu-trong-suong",
+      "tourSlug": "tay-con-linh",
+      "tourName": "Tây Côn Lĩnh",
+      "title": "Tây Côn Lĩnh một ngày: Đi xuyên rừng chè Shan Tuyết cổ thụ trong sương",
+      "tripDate": "2026-11-28",
+      "weatherSummary": "Sương mù nhẹ buổi sáng, hửng nắng trưa, 13°C",
+      "guestCount": 9,
+      "coverImage": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1400&q=80",
+      "summary": "14km đi và về trong ngày, đi qua những gốc chè hàng trăm năm tuổi phủ đầy rêu xanh — cảm giác như bước vào một thế giới nguyên thủy.",
+      "content": "Tây Côn Lĩnh không quá dài nhưng đủ dốc để đôi chân cảm nhận rõ từng nhịp tim. Điều đặc biệt nhất của cung đường này là thảm thực vật: rừng nguyên sinh dày đặc, rêu phong bám kín thân cây cổ thụ và mùi đất ẩm đặc trưng của Đông Bắc.\n\nBữa trưa giữa rừng với cơm nắm, thịt nướng và ấm trà Shan Tuyết hái tại bản đã nạp đầy năng lượng cho cả 9 thành viên chạm đỉnh 2.427m trước 13h30.",
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Rừng nguyên sinh phủ sương buổi sớm"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Góc nhìn từ sườn núi Vị Xuyên"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "id": "story-03",
+      "slug": "lao-than-chuyen-di-dau-doi-cua-nhung-nguoi-moi",
+      "tourSlug": "lao-than",
+      "tourName": "Lảo Thẩn",
+      "title": "Lảo Thẩn — Nóc nhà Y Tý và lần đầu chạm mốc 2.860m của 8 newbie",
+      "tripDate": "2026-12-05",
+      "weatherSummary": "Trời quang, nắng vàng rực, hoàng hôn tím trên mây",
+      "guestCount": 12,
+      "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1400&q=80",
+      "summary": "8 trên 12 thành viên lần đầu đi trekking, nhưng tất cả đều cán đích với nụ cười rạng rỡ và bữa lẩu gà đen ấm sực trên lán.",
+      "content": "Lảo Thẩn luôn là lựa chọn dịu dàng nhất cho những ai lần đầu muốn thử 'về rừng'. Đường đi thoáng đãng, không quá nhiều rừng rậm, tầm nhìn mở rộng suốt hành trình.\n\nBuổi tối trên lán nghỉ ở độ cao 2.400m, không sóng điện thoại, không deadline — cả đoàn quây quần bên bếp củi kể chuyện nghề, chuyện đời đến tận khuya dưới bầu trời đầy sao.",
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Hoàng hôn trên thung lũng Y Tý"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1200&q=80",
+          "caption": "Sáng sớm trước giờ chạm đỉnh 2.860m"
+        }
+      ],
+      "featured": true
+    }
+  ]
+}

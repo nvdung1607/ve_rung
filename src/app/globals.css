@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-stone-bg: #F5F2EB;
+  --color-forest-dark: #111D17;
+  --color-forest-mid: #1A2E23;
+  --color-moss: #264234;
+  --color-ember: #D96B27;
+  --color-ember-dark: #B95519;
+  --color-bark: #1A1E1B;
+  --color-sage: #5F6B64;
+  --color-stone-border: #E2DDD2;
+  --font-serif: var(--font-lora), Georgia, serif;
+  --font-sans: var(--font-be-vietnam), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F5F2EB;
+  color: #1A1E1B;
+  font-family: var(--font-be-vietnam), system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.bg-topo {
+  background-image: radial-gradient(circle at 20% 20%, rgba(38, 66, 52, 0.06) 0%, transparent 45%),
+    radial-gradient(circle at 80% 70%, rgba(217, 107, 39, 0.05) 0%, transparent 45%);
+}
+
+.bg-topo-dark {
+  background-color: #111D17;
+  background-image: radial-gradient(circle at 15% 20%, rgba(45, 90, 66, 0.25) 0%, transparent 50%),
+    radial-gradient(circle at 85% 80%, rgba(217, 107, 39, 0.12) 0%, transparent 45%);
+}

@@ -1,0 +1,29 @@
+id,slug,name,elevation_m,duration_label,duration_days,difficulty_score,difficulty_level,price_vnd,original_price_vnd,distance_km,region,lat,lon,badges,listed_on_homepage,in_3d_explorer,weather_peak_slug
+tour-01,tay-con-linh,Tây Côn Lĩnh,2427,Trong ngày,1,7,vua-suc,2200000,2400000,14,"Đông Bắc (Vị Xuyên / Lùng Tao, Hà Giang)",22.773,104.828,"Tour mới; Giảm giá tour mới",true,true,tay-con-linh
+tour-02,ngu-chi-son,Ngũ Chỉ Sơn,2858,2N2Đ,2,8,thu-thach,3000000,,12,"Tây Bắc (Sa Pa, Lào Cai / Tam Đường, Lai Châu)",22.42,103.743,"Tour xe giường nằm",true,true,ngu-chi-son
+tour-03,fansipan,Fansipan,3143,2N2Đ,2,7,vua-suc,3000000,,18,"Sa Pa, Lào Cai",22.3033,103.775,"Tour xe giường nằm",true,true,fansipan
+tour-04,nam-kang-ho-tao,Nam Kang Ho Tao,2881,3N3Đ,3,10,thu-thach,4300000,4700000,28,"Tây Bắc (Tân Uyên, Lai Châu)",22.155,103.825,"Tour xe giường nằm; Giảm giá tour mới",true,true,nam-kang-ho-tao
+tour-05,can-chu,Can - Chu,2751,2N2Đ,2,9,thu-thach,3200000,,18,"Lai Châu",22.52,103.48,"Tour xe giường nằm",true,true,can-chu
+tour-06,can-chu-mieu,Can - Chu - Miêu,2751,3N3Đ,3,10,thu-thach,4300000,4700000,29,"Lai Châu",22.52,103.48,"Tour xe giường nằm; Giảm giá tour mới",true,true,can-chu
+tour-07,nui-muoi,Núi Muối,2215,2N2Đ,2,6,vua-suc,2700000,,16,"Bát Xát, Lào Cai",22.515,103.615,"Thiên Đường Săn Mây",true,true,nui-muoi
+tour-08,ta-chi-nhu,Tà Chì Nhù,2979,2N2Đ,2,7,vua-suc,2700000,,20,"Trạm Tấu, Yên Bái",21.594,104.248,"Tour Bán Chạy",true,true,ta-chi-nhu
+tour-09,lao-than,Lảo Thẩn,2860,2N2Đ,2,5,nhe-nhang,2700000,,16,"Y Tý, Bát Xát, Lào Cai",22.633,103.686,"Tour Bán Chạy",true,true,lao-than
+tour-10,ta-chi-nhu-nam-nghiep,Tà Chì Nhù (Nậm Nghiệp),2979,2N2Đ,2,5,nhe-nhang,2700000,,16,"Nậm Nghiệp, Mường La, Sơn La",21.594,104.248,"Tour Bán Chạy",true,true,ta-chi-nhu
+tour-11,lung-cung,Lùng Cúng,2913,2N2Đ,2,6,vua-suc,2700000,,16,"Mù Cang Chải, Yên Bái",21.908,104.228,"Tour Bán Chạy",true,true,lung-cung
+tour-12,phu-sa-phin,Phu Sa Phìn,2868,2N2Đ,2,7,vua-suc,2800000,,16,"Tây Bắc (hướng Hang Chú, Bắc Yên, Sơn La)",21.307,104.435,"Tour Bán Chạy",true,true,phu-sa-phin
+tour-13,samu,Sa Mu - U Bò,2756,2N2Đ,2,7.5,vua-suc,2800000,,23,"Xím Vàng - Làng Chếu, Bắc Yên, Sơn La",21.345,104.395,"Tour Bán Chạy",true,true,sa-mu-u-bo
+tour-14,nhiu-co-san,Nhìu Cồ San,2965,2N2Đ,2,8,thu-thach,2700000,,20,"Bát Xát, Lào Cai",22.593,103.626,"Tour Hot",true,true,nhiu-co-san
+tour-15,ta-lien-son,Tả Liên Sơn & Răng Cưa,2996,2N3Đ,2,8.5,thu-thach,3300000,,16,"Tam Đường, Lai Châu",22.463,103.553,"Tour xe giường nằm",true,true,ta-lien-son-rang-cua
+tour-16,ky-quan-san,Ky Quan San,3046,3N3Đ,3,8.5,thu-thach,3500000,,26,"Bát Xát, Lào Cai / Phong Thổ, Lai Châu",22.5072,103.5881,"Tour Hot",true,true,ky-quan-san
+tour-17,putaleng2d,Putaleng (2 Ngày),3049,2N2Đ,2,8,thu-thach,3000000,,16,"Tả Lèng - Hồ Thầu, Tam Đường, Lai Châu",22.425,103.605,"Tour xe giường nằm",true,true,putaleng
+tour-18,putaleng,Putaleng (3 Ngày),3049,3N3Đ,3,9,thu-thach,3800000,,26,"Tả Lèng - Sì Thâu Chải, Tam Đường, Lai Châu",22.425,103.605,"Tour xe giường nằm",true,true,putaleng
+tour-19,quang-binh,Quảng Bình - Bí mật Hang E,,1 ngày 2 đêm,1,5,nhe-nhang,3300000,,,"Phong Nha - Kẻ Bàng, Quảng Bình",17.55,106.28,"Tour xe giường nằm",true,false,
+tour-20,cua-tu,Cửa Tử - Thái Nguyên,,Trong ngày,1,5,nhe-nhang,900000,,3,"Đại Từ, Thái Nguyên",21.568,105.612,"Tour Mùa Hè",true,false,
+tour-21,ham-lon,Hàm Lợn,462,Trong ngày,1,3,nhe-nhang,100000,,8,"Sóc Sơn, Hà Nội",21.318,105.815,"Tour Siêu Hot",true,true,
+tour-22,ham-lon-suoi,Hàm Lợn - Suối,462,Trong ngày,1,5,nhe-nhang,150000,,8,"Sóc Sơn, Hà Nội",21.318,105.815,"Tour Mùa Hè",true,true,
+tour-23,da-giang,Đà Giang - Hoà Bình,,Trong ngày,1,4,nhe-nhang,950000,,,"Hoà Bình",20.815,105.338,"Tour Mùa Hè",true,false,
+tour-24,na-hang,Na Hang - Thác Nặm Me,,2N1Đ,2,3,nhe-nhang,2400000,,,"Na Hang - Lâm Bình, Tuyên Quang",22.365,105.415,"Tour Mùa Hè",true,false,
+tour-25,ba-vi,VQG Ba Vì,,Trong ngày,1,3,nhe-nhang,700000,,10,"Ba Vì, Hà Nội",21.063,105.367,"Tour Mùa Hè",true,false,
+tour-26,y-ty,Y Tý + Thác Rồng,,2N2Đ,2,4,nhe-nhang,2400000,,,"Bát Xát, Lào Cai",22.648,103.621,"Sitemap Extra",false,false,
+tour-27,hang-de-cho,Thác Háng Đề Chơ,1800,2N1Đ,2,5,nhe-nhang,1750000,,,"Trạm Tấu, Yên Bái",21.485,104.365,"Sitemap Extra",false,false,
+tour-28,tam-dao,Hiking Suối Ngọc,,Trong ngày,1,4,nhe-nhang,850000,,6,"VQG Tam Đảo, Vĩnh Phúc",21.456,105.643,"Sitemap Extra",false,false,

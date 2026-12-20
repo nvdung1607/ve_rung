@@ -1,0 +1,47 @@
+{
+  "brandName": "Về Rừng",
+  "brandEnglish": "Back to the Wild",
+  "slogan": "Chúng ta không chỉ lên rừng vì yêu cây cối hay chán phố thị. Con người đã sống trong rừng hàng triệu năm, so với chỉ vài trăm năm của đô thị hiện đại. Chúng ta chỉ là những con vượn đang nhớ nhà.",
+  "heroBadge": "Trekking Tây Bắc · Nhóm nhỏ nguyên bản",
+  "heroHeadline": "Về lại nơi từng là nhà.",
+  "heroImage": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2000&q=80",
+  "stats": [
+    { "label": "Chuyến về rừng", "value": "350+" },
+    { "label": "Người đã đồng hành", "value": "4.200+" },
+    { "label": "Đỉnh núi Tây Bắc", "value": "28 cung" }
+  ],
+  "contact": {
+    "phone": "0986.202.220",
+    "zalo": "0986202220",
+    "email": "xinchaoverung@gmail.com",
+    "address": "Hà Nội · Khởi hành hàng tuần lên vùng cao Tây Bắc",
+    "facebookUrl": "https://facebook.com",
+    "tiktokUrl": "https://tiktok.com",
+    "facebookReviewUrl": "https://facebook.com"
+  },
+  "webhook": {
+    "url": "",
+    "secret": "ve-rung-webhook-secret",
+    "telegramBotToken": "",
+    "telegramChatId": "",
+    "enabled": true
+  },
+  "philosophy": [
+    {
+      "title": "Nhóm nhỏ giữ sự tĩnh lặng",
+      "description": "Mỗi chuyến đi giới hạn tối đa 12 người để tiếng bước chân không lấn át tiếng gió rừng và ai cũng được chăm sóc sát sao."
+    },
+    {
+      "title": "Leave No Trace — Không để lại dấu vết",
+      "description": "Mang xuống toàn bộ rác sinh hoạt, tôn trọng hệ sinh thái nguyên sinh và văn hóa bản địa trên từng cung đường."
+    },
+    {
+      "title": "Leader & Porter bản địa tận tâm",
+      "description": "Đội ngũ am hiểu địa hình, thời tiết và luôn đồng hành từ nhịp thở đầu tiên cho đến lúc chạm đỉnh an toàn."
+    },
+    {
+      "title": "Bữa cơm nóng giữa rừng sâu",
+      "description": "Thực đơn đủ chất, đồ ăn tươi bản địa và trà gừng nóng bên bếp lửa lán nghỉ sau một ngày dài vượt dốc."
+    }
+  ]
+}

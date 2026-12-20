@@ -1,0 +1,160 @@
+{
+  "categories": [
+    "Áo khoác",
+    "Quần trekking",
+    "Giày leo núi",
+    "Balo",
+    "Gậy trekking",
+    "Mũ & Kính",
+    "Xà cạp & Tất",
+    "Phụ kiện cắm trại"
+  ],
+  "products": [
+    {
+      "id": "prod-01",
+      "sku": "VR-AK01",
+      "name": "Áo khoác chống nước 3 lớp Về Rừng Shell",
+      "category": "Áo khoác",
+      "priceVnd": 680000,
+      "originalPriceVnd": 790000,
+      "stock": 14,
+      "colors": ["Xanh rêu", "Đen tuyền", "Cam đất"],
+      "sizes": ["S", "M", "L", "XL"],
+      "image": "https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80"
+      ],
+      "description": "Chống gió, chống mưa rào chuẩn 10.000mm, khóa kéo ép nhiệt và lỗ thoáng khí dưới cánh tay. Phù hợp các cung Tây Bắc trên 2.500m."
+    },
+    {
+      "id": "prod-02",
+      "sku": "VR-GL02",
+      "name": "Giày trekking cổ lửng chống trượt Alpine Grip",
+      "category": "Giày leo núi",
+      "priceVnd": 950000,
+      "originalPriceVnd": 1150000,
+      "stock": 7,
+      "colors": ["Nâu đất", "Xám đá", "Rêu đậm"],
+      "sizes": ["37", "38", "39", "40", "41", "42", "43"],
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80"
+      ],
+      "description": "Đế gai sâu bám bùn đá ướt cực tốt, mũi bọc cao su chống va đập đá, lót thoáng khí giảm phồng rộp khi xuống dốc dài."
+    },
+    {
+      "id": "prod-03",
+      "sku": "VR-BL03",
+      "name": "Balo trekking trợ lực 30L Back to the Wild",
+      "category": "Balo",
+      "priceVnd": 590000,
+      "originalPriceVnd": null,
+      "stock": 11,
+      "colors": ["Xanh rừng", "Đen nhám"],
+      "sizes": ["30L"],
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80"
+      ],
+      "description": "Khung lưng lưới thoáng khí, đai hông trợ lực phân tán 60% trọng lượng, kèm áo mưa bọc balo tích hợp đáy."
+    },
+    {
+      "id": "prod-04",
+      "sku": "VR-GT04",
+      "name": "Cặp gậy trekking hợp kim nhôm 7075 siêu nhẹ",
+      "category": "Gậy trekking",
+      "priceVnd": 320000,
+      "originalPriceVnd": 380000,
+      "stock": 22,
+      "colors": ["Đen cam", "Bạc rêu"],
+      "sizes": ["Gấp gọn 36cm"],
+      "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=900&q=80"
+      ],
+      "description": "Trọng lượng chỉ 220g/chiếc, khóa gạt nhanh bằng kim loại, tay cầm EVA thấm mồ hôi giúp giảm 30% áp lực lên đầu gối khi xuống núi."
+    },
+    {
+      "id": "prod-05",
+      "sku": "VR-QT05",
+      "name": "Quần trekking nhanh khô co giãn 4 chiều",
+      "category": "Quần trekking",
+      "priceVnd": 360000,
+      "originalPriceVnd": null,
+      "stock": 18,
+      "colors": ["Xám than", "Xanh rêu", "Be cát"],
+      "sizes": ["S", "M", "L", "XL"],
+      "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=900&q=80"
+      ],
+      "description": "Vải ripstop chống xước gai rừng, trượt nước nhẹ, khô nhanh chỉ sau 20 phút đi gió."
+    },
+    {
+      "id": "prod-06",
+      "sku": "VR-XC06",
+      "name": "Xà cạp chống vắt & bùn đất cao cổ",
+      "category": "Xà cạp & Tất",
+      "priceVnd": 145000,
+      "originalPriceVnd": null,
+      "stock": 35,
+      "colors": ["Đen", "Cam đất"],
+      "sizes": ["Free size"],
+      "image": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=900&q=80"
+      ],
+      "description": "Chống nước, chống vắt và ngăn đất đá lọt vào cổ giày khi đi rừng ẩm như Tây Côn Lĩnh, Putaleng, Nam Kang Ho Tao."
+    },
+    {
+      "id": "prod-07",
+      "sku": "VR-MK07",
+      "name": "Mũ tai bèo chống nắng UPF50+ có dây rút gió",
+      "category": "Mũ & Kính",
+      "priceVnd": 160000,
+      "originalPriceVnd": 190000,
+      "stock": 19,
+      "colors": ["Rêu đá", "Be cát", "Đen"],
+      "sizes": ["Free size"],
+      "image": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=80"
+      ],
+      "description": "Vành rộng che gáy, lưới thoáng hai bên và dây rút giữ chắc khi gặp gió giật trên sống núi."
+    },
+    {
+      "id": "prod-08",
+      "sku": "VR-PK08",
+      "name": "Đèn pin đội đầu sạc USB-C 450 Lumens chống nước",
+      "category": "Phụ kiện cắm trại",
+      "priceVnd": 240000,
+      "originalPriceVnd": null,
+      "stock": 0,
+      "colors": ["Đen cam"],
+      "sizes": ["Standard"],
+      "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80"
+      ],
+      "description": "Siêu nhẹ 65g, 5 chế độ sáng gồm ánh sáng đỏ không chói mắt trong lán, pin dùng liên tục 8 giờ săn bình minh."
+    },
+    {
+      "id": "prod-09",
+      "sku": "VR-PK09",
+      "name": "Tất len Merino giữ ấm & chống phồng rộp chân",
+      "category": "Xà cạp & Tất",
+      "priceVnd": 125000,
+      "originalPriceVnd": null,
+      "stock": 28,
+      "colors": ["Xám rêu", "Nâu đất"],
+      "sizes": ["M (36-40)", "L (41-44)"],
+      "image": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=900&q=80"
+      ],
+      "description": "Đệm dày vùng gót và mũi chân, kháng khuẩn tự nhiên không hôi chân sau 2-3 ngày liên tục trên núi."
+    }
+  ]
+}

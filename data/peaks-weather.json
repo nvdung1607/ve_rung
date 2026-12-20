@@ -1,0 +1,180 @@
+{
+  "openMeteoBaseUrl": "https://api.open-meteo.com/v1/forecast",
+  "recommendedQueryParams": {
+    "hourly": [
+      "temperature_2m",
+      "relative_humidity_2m",
+      "precipitation_probability",
+      "precipitation",
+      "cloud_cover",
+      "cloud_cover_low",
+      "cloud_cover_mid",
+      "cloud_cover_high",
+      "wind_speed_10m",
+      "wind_gusts_10m"
+    ],
+    "daily": [
+      "temperature_2m_max",
+      "temperature_2m_min",
+      "precipitation_sum",
+      "precipitation_probability_max",
+      "wind_gusts_10m_max",
+      "sunrise",
+      "sunset"
+    ],
+    "timezone": "Asia/Bangkok",
+    "forecast_days": 16
+  },
+  "peaks": [
+    {
+      "slug": "fansipan",
+      "name": "Fansipan",
+      "elevationM": 3143,
+      "lat": 22.3033,
+      "lon": 103.775,
+      "region": "Sa Pa, Lào Cai",
+      "isDefault": true,
+      "linkedTourSlugs": ["fansipan"]
+    },
+    {
+      "slug": "putaleng",
+      "name": "Putaleng",
+      "elevationM": 3049,
+      "lat": 22.425,
+      "lon": 103.605,
+      "region": "Tam Đường, Lai Châu",
+      "isDefault": false,
+      "linkedTourSlugs": ["putaleng2d", "putaleng"]
+    },
+    {
+      "slug": "ky-quan-san",
+      "name": "Ky Quan San",
+      "elevationM": 3046,
+      "lat": 22.5072,
+      "lon": 103.5881,
+      "region": "Bát Xát, Lào Cai",
+      "isDefault": false,
+      "linkedTourSlugs": ["ky-quan-san"]
+    },
+    {
+      "slug": "ta-lien-son-rang-cua",
+      "name": "Tả Liên Sơn & Răng Cưa",
+      "elevationM": 2996,
+      "lat": 22.463,
+      "lon": 103.553,
+      "region": "Tam Đường, Lai Châu",
+      "isDefault": false,
+      "linkedTourSlugs": ["ta-lien-son"]
+    },
+    {
+      "slug": "ta-chi-nhu",
+      "name": "Tà Chì Nhù",
+      "elevationM": 2979,
+      "lat": 21.594,
+      "lon": 104.248,
+      "region": "Trạm Tấu, Yên Bái",
+      "isDefault": false,
+      "linkedTourSlugs": ["ta-chi-nhu", "ta-chi-nhu-nam-nghiep"]
+    },
+    {
+      "slug": "nhiu-co-san",
+      "name": "Nhìu Cồ San",
+      "elevationM": 2965,
+      "lat": 22.593,
+      "lon": 103.626,
+      "region": "Bát Xát, Lào Cai",
+      "isDefault": false,
+      "linkedTourSlugs": ["nhiu-co-san"]
+    },
+    {
+      "slug": "lung-cung",
+      "name": "Lùng Cúng",
+      "elevationM": 2913,
+      "lat": 21.908,
+      "lon": 104.228,
+      "region": "Mù Cang Chải, Yên Bái",
+      "isDefault": false,
+      "linkedTourSlugs": ["lung-cung"]
+    },
+    {
+      "slug": "nam-kang-ho-tao",
+      "name": "Nam Kang Ho Tao",
+      "elevationM": 2881,
+      "lat": 22.155,
+      "lon": 103.825,
+      "region": "Tân Uyên, Lai Châu",
+      "isDefault": false,
+      "linkedTourSlugs": ["nam-kang-ho-tao"]
+    },
+    {
+      "slug": "phu-sa-phin",
+      "name": "Phu Sa Phìn",
+      "elevationM": 2868,
+      "lat": 21.307,
+      "lon": 104.435,
+      "region": "Bắc Yên, Sơn La",
+      "isDefault": false,
+      "linkedTourSlugs": ["phu-sa-phin"]
+    },
+    {
+      "slug": "lao-than",
+      "name": "Lảo Thẩn",
+      "elevationM": 2860,
+      "lat": 22.633,
+      "lon": 103.686,
+      "region": "Y Tý, Bát Xát, Lào Cai",
+      "isDefault": false,
+      "linkedTourSlugs": ["lao-than"]
+    },
+    {
+      "slug": "ngu-chi-son",
+      "name": "Ngũ Chỉ Sơn",
+      "elevationM": 2858,
+      "lat": 22.42,
+      "lon": 103.743,
+      "region": "Sa Pa, Lào Cai",
+      "isDefault": false,
+      "linkedTourSlugs": ["ngu-chi-son"]
+    },
+    {
+      "slug": "sa-mu-u-bo",
+      "name": "Sa Mu - U Bò",
+      "elevationM": 2756,
+      "lat": 21.345,
+      "lon": 104.395,
+      "region": "Bắc Yên, Sơn La",
+      "isDefault": false,
+      "linkedTourSlugs": ["samu"]
+    },
+    {
+      "slug": "can-chu",
+      "name": "Can - Chu",
+      "elevationM": 2751,
+      "lat": 22.52,
+      "lon": 103.48,
+      "region": "Lai Châu",
+      "isDefault": false,
+      "linkedTourSlugs": ["can-chu", "can-chu-mieu"]
+    },
+    {
+      "slug": "tay-con-linh",
+      "name": "Tây Côn Lĩnh",
+      "elevationM": 2427,
+      "lat": 22.773,
+      "lon": 104.828,
+      "region": "Vị Xuyên, Hà Giang",
+      "isDefault": false,
+      "linkedTourSlugs": ["tay-con-linh"]
+    },
+    {
+      "slug": "nui-muoi",
+      "name": "Núi Muối",
+      "elevationM": 2215,
+      "lat": 22.515,
+      "lon": 103.615,
+      "region": "Bát Xát, Lào Cai",
+      "isDefault": false,
+      "linkedTourSlugs": ["nui-muoi"]
+    }
+  ]
+}

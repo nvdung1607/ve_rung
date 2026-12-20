@@ -1,0 +1,45 @@
+{
+  "endpoint": "POST /api/leads",
+  "envVariables": {
+    "LEAD_WEBHOOK_URL": "https://hook.eu2.make.com/xxxxx hoặc URL n8n / Zapier / Discord Webhook",
+    "LEAD_WEBHOOK_SECRET": "chuỗi bí mật gửi qua header X-VeRung-Signature để xác thực",
+    "TELEGRAM_BOT_TOKEN": "tùy chọn nếu muốn bắn trực tiếp vào nhóm Telegram Sales",
+    "TELEGRAM_CHAT_ID": "ID nhóm Telegram nhận thông báo lead mới"
+  },
+  "clientRequestPayload": {
+    "tourSlug": "tay-con-linh",
+    "tourName": "Tây Côn Lĩnh",
+    "preferredDate": "2026-12-20",
+    "guestCount": 4,
+    "phone": "0987654321",
+    "fullName": "Nguyễn Văn A",
+    "note": "Nhóm 4 người chưa leo núi bao giờ",
+    "sourceUrl": "https://verung.vn/tours/tay-con-linh",
+    "utmSource": "facebook",
+    "utmCampaign": "san-may-thang-12"
+  },
+  "outboundWebhookPayload": {
+    "event": "lead.created",
+    "brand": "Về Rừng / Back to the Wild",
+    "leadId": "lead_20261211_001",
+    "createdAt": "2026-12-11T10:15:00.000Z",
+    "customer": {
+      "fullName": "Nguyễn Văn A",
+      "phone": "0987654321",
+      "zaloQuickLink": "https://zalo.me/0987654321"
+    },
+    "bookingIntent": {
+      "tourSlug": "tay-con-linh",
+      "tourName": "Tây Côn Lĩnh",
+      "preferredDate": "2026-12-20",
+      "guestCount": 4,
+      "estimatedRevenueVnd": 8800000,
+      "note": "Nhóm 4 người chưa leo núi bao giờ"
+    },
+    "tracking": {
+      "sourceUrl": "https://verung.vn/tours/tay-con-linh",
+      "utmSource": "facebook",
+      "utmCampaign": "san-may-thang-12"
+    }
+  }
+}
